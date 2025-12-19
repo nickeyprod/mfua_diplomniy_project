@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696438320319",
+    "project_id": "css-lan-db-cc981",
+    "storage_bucket": "css-lan-db-cc981.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696438320319:android:a06c590f462adbcc9a6a0a",
+        "android_client_info": {
+          "package_name": "com.example.csslan_tex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBj6MVcZ1WNZMUvolKCR0O078mQF8ATeBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
